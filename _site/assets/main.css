@@ -79,7 +79,7 @@ a {
   text-decoration: none;
 }
 a:visited {
-  color: rgb(22.9483471074, 86.2541322314, 168.5516528926);
+  color: rgb(8.9993518068%, 33.8251498947%, 66.0986874088%);
 }
 a:hover {
   color: #111;
@@ -185,7 +185,7 @@ pre > code {
  * Site header
  */
 .site-header {
-  border-top: 5px solid rgb(66.25, 66.25, 66.25);
+  border-top: 5px solid rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
   border-bottom: 1px solid #e8e8e8;
   min-height: 55.95px;
   position: relative;
@@ -200,7 +200,7 @@ pre > code {
   float: left;
 }
 .site-title, .site-title:visited {
-  color: rgb(66.25, 66.25, 66.25);
+  color: rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
 }
 
 .site-nav {
@@ -248,7 +248,7 @@ pre > code {
     text-align: center;
   }
   .site-nav .menu-icon > svg path {
-    fill: rgb(66.25, 66.25, 66.25);
+    fill: rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
   }
   .site-nav input ~ .trigger {
     clear: both;
