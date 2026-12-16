@@ -2,18 +2,17 @@
 
   <div class="wrapper">
 
-   
+    {% assign eco_url = page.url | prepend: "https://magdalenasabat.github.io" | url_encode %}
+    <div class="footer-top">
+      <span class="footer-name">{{ site.author | default: site.title | escape }}</span>
+      <a class="ecoindex-badge" href="https://bff.ecoindex.fr/redirect/?url={{ eco_url }}" target="_blank" rel="noopener">
+        <img src="https://bff.ecoindex.fr/badge/?theme=light&url={{ eco_url }}" alt="Ecoindex score for this page" height="20">
+      </a>
+    </div>
+
     <div class="footer-col-wrapper">
       <div class="footer-col footer-col-1">
         <ul class="social-media-list">
-           <li>
-            {% if site.author %}
-              {{ site.author | escape }}
-            {% else %}
-              {{ site.title | escape }}
-            {% endif %}
-            </li>
-
           <li>
           {% if site.gs_username %}
           {% include icon-gs.html username=site.gs_username %}
@@ -22,7 +21,7 @@
           {% if site.email_user %}
           {% include icon-email.html username=site.email_user domain=site.email_domain %}
           {% endif %}
-        
+
           {% if site.github_username %}
           {% include icon-github.html username=site.github_username %}
           {% endif %}
@@ -34,7 +33,7 @@
           {% if site.OSF_username %}
           {% include icon-osf.html username=site.OSF_username %}
           {% endif %}
-          
+
           {% if site.orcid_username %}
           {% include icon-orcid.html username=site.orcid_username %}
           {% endif %}
@@ -43,9 +42,7 @@
       </div>
 
       <div class="footer-col footer-col-3">
-        <p>{{ site.description | escape }}</p>
-        <div id="ecoindex-badge"></div>
-          <script src="https://cdn.jsdelivr.net/gh/cnumr/ecoindex_badge@3/assets/js/ecoindex-badge.js" defer></script>
+        <!-- <p>{{ site.description | escape }}</p> -->
       </div>
     </div>
 

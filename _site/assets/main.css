@@ -409,6 +409,21 @@ pre > code {
   }
 }
 
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  color: #828282;
+  font-size: 15px;
+}
+.footer-top .ecoindex-badge {
+  margin-left: auto;
+}
+.footer-top .ecoindex-badge img {
+  display: block;
+}
+
 /**
  * Syntax highlighting styles
  */

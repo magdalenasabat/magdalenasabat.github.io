@@ -248,3 +248,19 @@
     }
   }
 }
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-unit / 2;
+  color: $grey-color;
+  @include relative-font-size(0.9375);
+
+  .ecoindex-badge {
+    margin-left: auto;
+  }
+
+  .ecoindex-badge img {
+    display: block;
+  }
+}
