@@ -12,6 +12,12 @@ Before moving into research on human behaviour and climate, I trained as a neuro
 
 Privately I'm an impulsive pickler. I advocate for slow and open science. I am also a co-founder of Green Wave, a non-profit initiative dedicated to research and education on the biodiversity crisis and pathways for collective action.
 
+<div id="ecoindex-badge"></div>
+<script
+  src="https://cdn.jsdelivr.net/gh/cnumr/ecoindex_badge@3/assets/js/ecoindex-badge.js"
+  defer
+></script>
+
 
 
 
