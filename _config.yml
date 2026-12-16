@@ -16,9 +16,9 @@
 title: Magdalena Sabat
 email_user: m.j.sabat
 email_domain: fsw.leidenuniv.nl
-description: > # this means to ignore newlines until "baseurl:"
+description: "Cognitive scientist studying collective behaviour and early predictors of social tipping points." >  # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://magdalenasabat.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 bluesky_username: magdalenasabat.bsky.social
 github_username: magdalenasabat
 gs_username: LQNr-DEAAAAJ&hl=en
